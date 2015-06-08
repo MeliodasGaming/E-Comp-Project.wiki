@@ -1,1 +1,1 @@
-# Ragnarok (E - Comp "Wiki Of Developers")
+# Wiki Of Developers
